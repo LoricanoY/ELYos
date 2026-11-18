@@ -1,6 +1,6 @@
 # ELYos
 
-One ecosystem. Multiple systems. One at a time.
+One ecosystem. Multiple systems.
 
 ELYos is a modular operating system ecosystem.
 
