@@ -123,7 +123,7 @@ To preserve core stability and security:
 
 The immediate milestone is developing a functional ELYos Core running within a **QEMU virtual machine** capable of installing and launching **ArchELYos**:
 
-- [ ] **Phase 1 — Preparation:** Repository structure, build pipelines, QEMU configuration.
+- [✅] **Phase 1 — Preparation:** Repository structure, build pipelines, QEMU configuration.
 - [ ] **Phase 2 — ELYos Core:** Boot supervisor, module selector, terminal, configuration system.
 - [ ] **Phase 3 — ArchELYos:** Build first `.elyossysmod` package, automated installer, bare-metal/VM boot.
 - [ ] **Phase 4 — Management & Recovery:** Fault detection (3 consecutive failed boots), atomic backups, recovery USB.
