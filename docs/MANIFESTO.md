@@ -1,6 +1,6 @@
 # The ELYos Manifesto
 
-> *"One ecosystem. Multiple systems. One at a time."*
+> *"One ecosystem. Multiple systems. One at a time (for now)."*
 
 ---
 
@@ -23,9 +23,9 @@ In ELYos, specialized operating systems are treated as modular components (**ELY
 The design, architecture, and evolution of ELYos are strictly bound to ten non-negotiable principles:
 
 ### I. Single Active System Module
-> **Only one ELYos System Module may be active at any given time.**
+> **Only one ELYos System Module may be active at any given time, at least for now.**
 
-Switching between operating systems requires rebooting the machine. ELYos does not allow simultaneous execution of two system modules, nor does it embed windows or processes of an inactive module inside the active one. Each system module receives dedicated, uncompromised access to bare-metal hardware.
+Switching between operating systems requires rebooting the machine. ELYos does not allow simultaneous execution of two system modules, nor does it embed windows or processes of an inactive module inside the active one. Each system module receives dedicated, uncompromised access to bare-metal hardware. This is so malicious system modules don't take control (if you download a malicious system module is all your fault).
 
 ### II. Independent and Protected Core
 > **ELYos Core is the sovereign foundation of the ecosystem.**
@@ -86,4 +86,4 @@ By defining clear manifests, standardized package formats (`.elyossysmod` and `.
 
 The ultimate objective of ELYos is to make operating systems interchangeable lenses through which users interact with their hardware and data. Whether booting into a high-performance gaming environment, a streamlined development workstation, or a legacy productivity system, the user is always at home in **ELYos**.
 
-*One ecosystem. Multiple systems. One at a time.*
+*One ecosystem. Multiple systems. One at a time (for now).*
