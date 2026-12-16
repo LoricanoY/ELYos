@@ -3,7 +3,7 @@
 > **Version:** 0.1 · Consolidated Technical Draft  
 > **Date:** November 11, 2026  
 > **Official Terminology:** `ELYos Core` · `ELYos System Modules` · `ELYos Modules`  
-> **Slogan:** *One ecosystem. Multiple systems. One at a time.*
+> **Slogan:** *One ecosystem. Multiple systems. One at a time (for now).*
 
 ---
 
