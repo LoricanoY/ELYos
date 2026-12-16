@@ -19,7 +19,7 @@ With ELYos, each operating system runs directly on bare-metal hardware with 100%
 ELYos is founded upon **10 non-negotiable principles** detailed in our [Manifesto](docs/MANIFESTO.md). The foundational rule governing the entire ecosystem is:
 
 > **Only one ELYos System Module may be active at any given time.**  
-> Switching between operating systems requires rebooting the machine. Simultaneous execution or window embedding across modules is strictly prohibited.
+> Switching between operating systems requires rebooting the machine. Simultaneous execution or window embedding across modules is not available for now.
 
 ---
 
